@@ -8,14 +8,31 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        vortiq: {
+                            bg: "#0D121C",
+                            surface: "#1C2333",
+                            footer: "#1E293B",
+                            accent: "#FF7A1A",
+                            muted: "#8A93A6"
+                        }
+                    }
+                }
+            }
+        };
+    </script>
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.8.1/dist/css/foundation.min.css">
 </head>
 <body data-build="r1107">
 <div class="kx-shell-07">
     <main>
-        <section class="hero" id="hero">
-            <div class="hero-content">
+        <section class="hero px-[8%] py-20" id="hero">
+            <div class="hero-content max-w-[750px]">
                 <p class="hero-subtitle">AUDITORIA Y CALIDAD DE SOFTWARE</p>
                 <h1>
                     soluciones inteligentes para hacer crecer <span>Tu negocio en linea</span>
@@ -23,7 +40,7 @@
                 <p class="hero-description">
                     Auditamos tu codigo, detectamos riesgos antes de que lleguen a produccion y te ayudamos a lanzar software confiable.
                 </p>
-                <form class="hero-form">
+                <form class="hero-form flex gap-3 max-[600px]:flex-col">
                     <label for="hero-email" class="visually-hidden">Correo electronico</label>
                     <input type="email" id="hero-email" placeholder="Ingresa tu correo electronico" required>
                     <button type="submit">suscribirme</button>
@@ -31,8 +48,8 @@
             </div>
         </section>
 
-        <section class="about grid-x" id="about">
-            <div class="about-content cell medium-6">
+        <section class="about grid grid-cols-1 items-center md:grid-cols-2" id="about">
+            <div class="about-content p-6">
                 <p class="section-label">NOSOTROS</p>
                 <h2>
                     El mejor lugar para auditar tu software
@@ -43,7 +60,7 @@
                 </p>
                 <a href="#services" class="about-link">Mas informacion</a>
             </div>
-            <div class="about-image cell medium-6">
+            <div class="about-image p-6">
                 <img src="assets/img/about.jpg" alt="Persona programando en un computador">
             </div>
         </section>
@@ -58,7 +75,7 @@
                     Startups, agencias y areas de I confian en nosotros para mantener su software sano mientras crecen.
                 </p>
             </div>
-            <div class="services-grid">
+            <div class="services-grid grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
                 <article class="service-card">
                     <div class="service-icon">01</div>
                     <h3>Publicacion</h3>
@@ -90,7 +107,7 @@
                     Resolvemos tus dudas
                 </h2>
             </div>
-            <div class="faq-list">
+            <div class="faq-list max-w-[850px]">
                 <details class="faq-item">
                     <summary>¿Como me registro en el servicio?</summary>
                     <p>
@@ -120,7 +137,7 @@
                 <p>
                     Suscribete a nuestro boletin y recibe novedades sobre seguridad y buenas practicas.
                 </p>
-                <form class="newsletter-form">
+                <form class="newsletter-form flex gap-3 max-[600px]:flex-col">
                     <label for="newsletter-email" class="visually-hidden">Correo electronico</label>
                     <input type="email" id="newsletter-email" placeholder="Ingresa tu correo electronico" required>
                     <button type="submit">suscribirme</button>
@@ -134,7 +151,7 @@
                     Lo que dicen nuestros clientes
                 </h2>
             </div>
-            <div class="testimonials-grid">
+            <div class="testimonials-grid grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
                 <article class="testimonial-card" id="testimonial-1">
                     <p>
                         "Encontaron en una semana problemas que llevabamos meses sin ver, El reporte fue clarisimo."
@@ -157,11 +174,11 @@
                     <span>Lider de producto</span>
                 </article>
             </div>
-            <div class="testimonial-indicators" aria-label="Navegacion de Testimonios">
+            <nav class="testimonial-indicators" aria-label="Navegacion de Testimonios">
                 <a href="#testimonial-1" aria-label="Testimonio 1">1</a>
                 <a href="#testimonial-2" aria-label="Testimonio 2">2</a>
                 <a href="#testimonial-3" aria-label="Testimonio 3">3</a>
-            </div>
+            </nav>
         </section>
         <footer class="site-footer">
             <div class="footer-content">
@@ -180,7 +197,7 @@
     </main>
     </div>
 <header class="site-header" id="home">
-    <nav class="navigation" aria-label="Navegacion principal">
+    <nav class="navigation flex flex-wrap items-center justify-between gap-6 max-[913px]:flex-col" aria-label="Navegacion principal">
         <a href="#home" class="logo">Vortiq systems</a>
         <ul class="nav-links">
             <li><a href="#home">Inicio</a></li>
